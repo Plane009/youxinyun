@@ -1,6 +1,6 @@
 # 优信云官网
 
-优信云官网入口：[点击进入优信云官网](https://aff.kitdude.com/youxin)
+优信云官网入口：[点击进入优信云官网](https://aff.kitdude.com/youxin?utm_source=github.com%2FPlane009%2Fyouxinyun&utm_content=article_inline)
 
 优信云提供 LV1–LV4、旗舰版大流量和不限时套餐，月付 ¥19.99 起，流量从 100 GB 到 1,200 GB。套餐按节点等级、速率、设备数量和流量区分，并提供 IPLC、全球节点和流媒体解锁，适合从轻度个人使用到多设备大流量场景。
 
@@ -52,7 +52,7 @@ LV4 和旗舰版大流量页面还列出了买三个月赠送一个月的活动�
 
 ### 优信云官网地址是什么？
 
-优信云官网入口为：[https://aff.kitdude.com/youxin](https://aff.kitdude.com/youxin)。
+优信云官网入口为：[https://aff.kitdude.com/youxin](https://aff.kitdude.com/youxin?utm_source=github.com%2FPlane009%2Fyouxinyun&utm_content=article_inline)。
 
 ### 优信云流量多久重置？
 
@@ -68,4 +68,4 @@ LV2 及以上套餐页面列出了 IPLC 节点支持。
 
 ## 进入优信云官网
 
-[点击进入优信云官网，查看套餐和优惠](https://aff.kitdude.com/youxin)
+[点击进入优信云官网，查看套餐和优惠](https://aff.kitdude.com/youxin?utm_source=github.com%2FPlane009%2Fyouxinyun&utm_content=article_inline)
